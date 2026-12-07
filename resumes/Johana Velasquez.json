@@ -17,6 +17,13 @@
   ],
   "experience": [
     {
+      "company": "Infinite Computer Solutions",
+      "title": "Senior Software Engineer",
+      "start_date": "Jan 2026",
+      "end_date": "Present",
+      "location": "Remote"
+    },
+    {
       "company": "Curseria",
       "title": "Senior Software Engineer",
       "start_date": "Jan 2023",
