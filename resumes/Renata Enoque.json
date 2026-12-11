@@ -18,6 +18,12 @@
   ],
   "experience": [
     {
+      "company": "Handshake",
+      "title": "AI Agent Safety Evaluator",
+      "start_date": "Jun 2026",
+      "end_date": "Present"
+    },
+    {
       "company": "Amazon Web Services",
       "title": "Senior Software Engineer",
       "start_date": "Jan 2025",
